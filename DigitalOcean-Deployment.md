@@ -42,4 +42,4 @@ This process will be terminated upon logout, to run it in the background simply 
 
 Credit: [JonahAragon](https://github.com/JonahAragon)
 
-Note; as per the [403 error Wiki page](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/HTTP-403-Forbidden-Error) Digital Ocean may now be a blocked provider.
+Note; as per the [403 error Wiki page](https://github.com/bradandrews4/PokemonGo-Map/wiki/HTTP-403-Forbidden-Error) Digital Ocean may now be a blocked provider.
