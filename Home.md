@@ -5,7 +5,7 @@ Pokemon Go Map is aiming to bring a live visualization map of nearby Pokémon, P
 Video Setup: 
 * [Video Walkthrough](https://www.youtube.com/watch?v=RJKAulPCkRI)  
 * [German Amazon EC2 Tutorial](https://www.youtube.com/watch?v=FxcVGrszl3I)  
-* [Quick and Simple DigitalOcean Installer](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/DigitalOcean-Deployment)
+* [Quick and Simple DigitalOcean Installer](https://github.com/bradandrews4/PokemonGo-Map/wiki/DigitalOcean-Deployment)
 
 # Basic Installation
 
@@ -24,7 +24,7 @@ sudo apt-get install python python-pip python-dev nodejs nodejs-legacy npm
 ### How to get it up & running (grunt included) on a fresh Ubuntu 16.04 VPS/VM. root is implied.
 ```
 apt install git nodejs npm python-pip nodejs-legacy python-dev
-git clone -b develop https://github.com/AHAAAAAAA/PokemonGo-Map.git
+git clone -b develop https://github.com/PokemonGo-Map/PokemonGo-Map.git
 cd PokemonGo-Map/
 pip install --upgrade pip
 pip install -r requirements.txt
